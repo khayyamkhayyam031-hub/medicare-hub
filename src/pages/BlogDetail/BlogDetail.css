@@ -1,0 +1,240 @@
+.blog-detail-page {
+  padding: var(--spacing-lg) 0;
+  min-height: calc(100vh - var(--header-height));
+}
+
+.back-btn {
+  margin-bottom: var(--spacing-md);
+}
+
+.blog-article {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.article-header {
+  padding: var(--spacing-lg);
+  border-bottom: 1px solid var(--neutral-light);
+}
+
+.article-meta {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-md);
+}
+
+.article-header h1 {
+  color: var(--neutral-dark);
+  margin-bottom: var(--spacing-lg);
+  line-height: 1.3;
+}
+
+.article-author {
+  display: flex;
+  gap: var(--spacing-md);
+  align-items: center;
+}
+
+.author-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+}
+
+.author-details h4 {
+  color: var(--neutral-dark);
+  margin-bottom: 4px;
+}
+
+.author-details p {
+  color: var(--neutral-medium);
+  font-size: 0.875rem;
+  margin-bottom: 4px;
+}
+
+.article-date {
+  color: var(--neutral-medium);
+  font-size: 0.75rem;
+}
+
+.article-featured-image {
+  width: 100%;
+  height: 400px;
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 8rem;
+  border-radius: var(--radius-sm);
+}
+
+.article-content {
+  padding: var(--spacing-lg);
+  line-height: 1.8;
+}
+
+.article-content h2 {
+  color: var(--neutral-dark);
+  margin-top: var(--spacing-lg);
+  margin-bottom: var(--spacing-sm);
+  font-size: 1.75rem;
+}
+
+.article-content p {
+  color: var(--neutral-medium);
+  margin-bottom: var(--spacing-md);
+  font-size: 1.125rem;
+}
+
+.article-footer {
+  padding: var(--spacing-lg);
+  border-top: 1px solid var(--neutral-light);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+}
+
+.article-tags,
+.article-share {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  flex-wrap: wrap;
+}
+
+.article-tags strong,
+.article-share strong {
+  color: var(--neutral-dark);
+}
+
+.tag {
+  display: inline-block;
+  padding: 4px 12px;
+  background-color: var(--neutral-light);
+  color: var(--neutral-dark);
+  border-radius: 12px;
+  font-size: 0.875rem;
+}
+
+.share-btn {
+  padding: 6px 16px;
+  background-color: var(--neutral-light);
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: all 0.3s ease;
+}
+
+.share-btn:hover {
+  background-color: var(--primary-color);
+  color: var(--white);
+}
+
+.author-bio {
+  padding: var(--spacing-lg);
+}
+
+.author-bio h3 {
+  color: var(--neutral-dark);
+  margin-bottom: var(--spacing-md);
+}
+
+.bio-content {
+  display: flex;
+  gap: var(--spacing-md);
+  align-items: flex-start;
+}
+
+.bio-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  flex-shrink: 0;
+}
+
+.bio-content h4 {
+  color: var(--neutral-dark);
+  margin-bottom: var(--spacing-xs);
+}
+
+.bio-content p {
+  color: var(--neutral-medium);
+  line-height: 1.6;
+}
+
+.related-posts {
+  margin-top: var(--spacing-lg);
+}
+
+.related-posts h3 {
+  color: var(--neutral-dark);
+  margin-bottom: var(--spacing-md);
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-md);
+}
+
+.related-post-card {
+  padding: var(--spacing-md);
+  cursor: pointer;
+}
+
+.related-post-card h4 {
+  color: var(--neutral-dark);
+  margin: var(--spacing-sm) 0;
+  font-size: 1rem;
+}
+
+.read-more {
+  color: var(--primary-color);
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .article-header {
+    padding: var(--spacing-md);
+  }
+
+  .article-content {
+    padding: var(--spacing-md);
+  }
+
+  .article-featured-image {
+    height: 250px;
+    font-size: 5rem;
+  }
+
+  .article-footer {
+    flex-direction: column;
+    padding: var(--spacing-md);
+  }
+
+  .related-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bio-content {
+    flex-direction: column;
+  }
+}
+

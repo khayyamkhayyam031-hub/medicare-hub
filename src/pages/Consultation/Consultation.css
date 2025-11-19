@@ -1,0 +1,444 @@
+.consultation-page {
+  min-height: calc(100vh - var(--header-height));
+  background-color: var(--neutral-dark);
+}
+
+.container-full {
+  max-width: 100%;
+  padding: var(--spacing-md);
+}
+
+.consultation-layout {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: var(--spacing-md);
+  height: calc(100vh - var(--header-height) - var(--spacing-md) * 2);
+}
+
+.video-section {
+  height: 100%;
+}
+
+.video-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Pre-Call */
+.pre-call {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: var(--spacing-xl);
+}
+
+.doctor-preview {
+  margin-bottom: var(--spacing-xl);
+}
+
+.doctor-avatar-large {
+  width: 150px;
+  height: 150px;
+  margin: 0 auto var(--spacing-md);
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 5rem;
+}
+
+.doctor-preview h2 {
+  color: var(--neutral-dark);
+  margin-bottom: var(--spacing-xs);
+}
+
+.doctor-specialty {
+  color: var(--primary-color);
+  font-weight: 600;
+  margin-bottom: var(--spacing-sm);
+}
+
+.consultation-fee {
+  color: var(--neutral-medium);
+  font-size: 0.875rem;
+}
+
+.pre-call-info h3 {
+  color: var(--neutral-dark);
+  margin-bottom: var(--spacing-md);
+}
+
+.pre-call-checklist {
+  text-align: left;
+  display: inline-block;
+  margin-bottom: var(--spacing-lg);
+}
+
+.pre-call-checklist li {
+  color: var(--neutral-medium);
+  margin-bottom: var(--spacing-xs);
+  font-size: 0.875rem;
+}
+
+/* Active Call */
+.active-call {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.video-container {
+  flex: 1;
+  position: relative;
+  background-color: var(--neutral-dark);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.main-video {
+  width: 100%;
+  height: 100%;
+}
+
+.video-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.doctor-video {
+  background: linear-gradient(135deg, rgba(46, 204, 113, 0.2) 0%, rgba(31, 138, 76, 0.2) 100%);
+}
+
+.video-avatar {
+  font-size: 8rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.video-label {
+  background-color: rgba(0, 0, 0, 0.6);
+  color: var(--white);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+}
+
+.self-video {
+  position: absolute;
+  bottom: var(--spacing-md);
+  right: var(--spacing-md);
+  width: 200px;
+  height: 150px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 3px solid var(--primary-color);
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.video-avatar-small {
+  font-size: 3rem;
+}
+
+.video-label-small {
+  background-color: rgba(0, 0, 0, 0.8);
+  color: var(--white);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+}
+
+.call-controls {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md);
+  background-color: var(--white);
+  border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+}
+
+.control-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: var(--neutral-light);
+  border: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.control-btn:hover {
+  background-color: var(--neutral-medium);
+  transform: scale(1.1);
+}
+
+.control-btn.active {
+  background-color: var(--error-red);
+  color: var(--white);
+}
+
+.control-btn.end-call {
+  background-color: var(--error-red);
+}
+
+.control-btn.end-call:hover {
+  background-color: #c0392b;
+}
+
+.call-timer {
+  position: absolute;
+  top: var(--spacing-md);
+  left: var(--spacing-md);
+  background-color: rgba(0, 0, 0, 0.7);
+  color: var(--white);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  font-family: monospace;
+  font-size: 0.875rem;
+}
+
+.timer-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--error-red);
+  animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+/* Sidebar */
+.consultation-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  overflow-y: auto;
+}
+
+.chat-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 400px;
+}
+
+.chat-header {
+  padding: var(--spacing-md);
+  border-bottom: 1px solid var(--neutral-light);
+}
+
+.chat-header h3 {
+  color: var(--neutral-dark);
+  font-size: 1.125rem;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: var(--spacing-md);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.chat-message {
+  max-width: 80%;
+  padding: var(--spacing-sm);
+  border-radius: var(--radius-sm);
+}
+
+.doctor-message {
+  align-self: flex-start;
+  background-color: var(--neutral-light);
+}
+
+.user-message {
+  align-self: flex-end;
+  background-color: rgba(46, 204, 113, 0.1);
+  border: 1px solid var(--primary-color);
+}
+
+.message-sender {
+  font-weight: 600;
+  font-size: 0.75rem;
+  color: var(--neutral-dark);
+  margin-bottom: 4px;
+}
+
+.message-text {
+  color: var(--neutral-dark);
+  font-size: 0.875rem;
+  line-height: 1.4;
+  margin-bottom: 4px;
+}
+
+.message-time {
+  font-size: 0.7rem;
+  color: var(--neutral-medium);
+}
+
+.chat-input-form {
+  display: flex;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-md);
+  border-top: 1px solid var(--neutral-light);
+}
+
+.chat-input {
+  flex: 1;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border: 2px solid var(--neutral-light);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+}
+
+.chat-input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+.send-btn {
+  padding: var(--spacing-xs) var(--spacing-md);
+  background-color: var(--primary-color);
+  color: var(--white);
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.send-btn:hover {
+  background-color: var(--secondary-color);
+}
+
+.doctor-info-sidebar {
+  padding: var(--spacing-md);
+}
+
+.doctor-info-sidebar h3 {
+  color: var(--neutral-dark);
+  margin-bottom: var(--spacing-md);
+  font-size: 1.125rem;
+}
+
+.info-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--spacing-xs);
+}
+
+.info-label {
+  color: var(--neutral-medium);
+  font-size: 0.875rem;
+}
+
+.info-value {
+  color: var(--neutral-dark);
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.upload-section {
+  padding: var(--spacing-md);
+}
+
+.upload-section h3 {
+  color: var(--neutral-dark);
+  margin-bottom: var(--spacing-sm);
+  font-size: 1.125rem;
+}
+
+.upload-section p {
+  color: var(--neutral-medium);
+  font-size: 0.875rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.emergency-card-consultation {
+  padding: var(--spacing-md);
+  background: linear-gradient(135deg, rgba(231, 76, 60, 0.1) 0%, rgba(231, 76, 60, 0.05) 100%);
+  border-left: 4px solid var(--error-red);
+}
+
+.emergency-card-consultation h4 {
+  color: var(--neutral-dark);
+  margin-bottom: var(--spacing-xs);
+}
+
+.emergency-card-consultation p {
+  color: var(--neutral-medium);
+  font-size: 0.875rem;
+  margin-bottom: var(--spacing-md);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .consultation-layout {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .consultation-sidebar {
+    max-height: 600px;
+  }
+
+  .self-video {
+    width: 120px;
+    height: 90px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container-full {
+    padding: var(--spacing-xs);
+  }
+
+  .consultation-layout {
+    gap: var(--spacing-xs);
+  }
+
+  .call-controls {
+    flex-wrap: wrap;
+  }
+
+  .control-btn {
+    width: 40px;
+    height: 40px;
+    font-size: 1.25rem;
+  }
+
+  .self-video {
+    width: 100px;
+    height: 75px;
+    bottom: var(--spacing-xs);
+    right: var(--spacing-xs);
+  }
+}
+
